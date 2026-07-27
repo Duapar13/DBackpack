@@ -1,0 +1,21 @@
+package com.duapar.dbackpack.util;
+
+import org.bukkit.ChatColor;
+import org.bukkit.command.CommandSender;
+
+public final class Msg {
+
+    public static final String PREFIX =
+            ChatColor.DARK_GRAY + "[" + ChatColor.DARK_GREEN + "DBackpack" + ChatColor.DARK_GRAY + "] " + ChatColor.GRAY;
+
+    private Msg() {
+    }
+
+    public static void send(CommandSender sender, String message) {
+        sender.sendMessage(PREFIX + message);
+    }
+
+    public static void error(CommandSender sender, String message) {
+        sender.sendMessage(PREFIX + ChatColor.RED + message);
+    }
+}
