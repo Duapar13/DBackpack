@@ -1,0 +1,19 @@
+# ================================
+# DBackpack - Configuration
+# ================================
+
+# Type de stockage : "local" (fichiers YAML) ou "mysql"
+storage:
+  type: local
+
+  mysql:
+    host: localhost
+    port: 3306
+    database: dbackpack
+    username: root
+    password: ""
+    useSSL: false
+
+backpack:
+  # Nombre de slots (multiple de 9, entre 9 et 54).
+  size: 27

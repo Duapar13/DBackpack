@@ -1,0 +1,21 @@
+name: DBackpack
+version: '${project.version}'
+main: com.duapar.dbackpack.DBackpack
+api-version: '26.1'
+author: Duapar
+description: Sac de stockage portable additionnel par joueur, en GUI, persisté (YAML local ou MySQL).
+softdepend: [DAPI]
+
+permissions:
+  dbackpack.use:
+    description: Autorise à ouvrir son propre sac.
+    default: true
+  dbackpack.admin:
+    description: Autorise à consulter le sac d'un autre joueur.
+    default: op
+
+commands:
+  backpack:
+    description: Ouvre ton sac de stockage portable, ou celui d'un autre joueur (admin).
+    usage: /backpack|open <joueur>
+    aliases: [bp, sac]
